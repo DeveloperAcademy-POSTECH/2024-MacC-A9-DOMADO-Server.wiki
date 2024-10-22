@@ -1,1 +1,1 @@
-Welcome to the 2024-MacC-A9-DOMADO-Server wiki!
+애플말고 도마도 팀의 공유자전거 Flow를 보여주기 위해 구성한 서버에 대한 정보가 모여 있습니다. 
